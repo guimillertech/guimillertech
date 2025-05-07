@@ -2,7 +2,7 @@
 
 ## Sobre Mim
 
-👋 Olá! Eu sou Guilherme Miller, tenho experiência em front-end e análise de dados, criação de dashboards, Power BI, Python, Flask, e Django. 
+👋 Olá! Eu sou Guilherme Miller, estudante de Análise e Desenvolvimento de Sistemas, tenho experiência em front-end e análise de dados, criação de dashboards, Power BI, Python, Flask, e Django. 
 Atualmente, estou aprendendo Flutter e React Native para desenvolvimento mobile.
 
 ## Projetos Principais
